@@ -1,1 +1,1 @@
-console.log("JUNIOR bnhfvbuyjzzzzzzt");
+console.log("JUNIOR ");
